@@ -1,16 +1,16 @@
-# ##Concept
-## ###Summary
+# Concept
+## Summary
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
-Here you will find features of ...
+<br> Here you will find features of ...
 
-## ###Detailed Overview
+## Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
-Product X provides:
+<br>Product X provides:
 * feature 1 
 * feature 2
 
 
-## ###Example
+## Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
 
